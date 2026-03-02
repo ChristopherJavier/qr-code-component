@@ -19,7 +19,7 @@ This my solution to the [QR code component challenge on Frontend Mentor](https:/
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: [qr-code-component]([https://your-solution-url.com](https://christopherjavier.github.io/qr-code-component/))
 
 ## My process
 
